@@ -1,0 +1,7 @@
+TASK:
+Extract structured knowledge from the list of articles and provide a concise summary based on the given output structure. The list is appended below.
+
+
+
+
+
