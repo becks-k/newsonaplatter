@@ -1,6 +1,7 @@
 import feedparser
 from newspaper import Article
 import json
+import uuid
 
 
 # RSS Feed Url
@@ -52,8 +53,9 @@ def fetch_news_test(preferences: dict):
     return extracted_news
 
 
-def fetch_news(preferences: dict) -> list:
+def fetch_news(preferences: dict, max_articles: int) -> list:
     extracted_news = list()
+    id = 0
     
     for source, topics in preferences.items():
         print(f"Checking source: {source}")
@@ -61,9 +63,15 @@ def fetch_news(preferences: dict) -> list:
         for topic in topics:
             feed_url = NEWS_FEEDS[source][topic]
             feed = feedparser.parse(feed_url)
+            print(f"Fetching from {source}: {topic}...")
             
-            for entry in feed.entries[:3]:
+            for entry in feed.entries[:max_articles]:
+                if "/video/" in entry.get("link"):
+                    print(f"Skipping video (URL): {entry.get("link")}")
+                    continue
+                
                 news = dict() 
+                news["id"] = str(uuid.uuid4())
                 news["source"] = source
                 news["category"] = topic
                 news["title"] = entry.get("title", "")

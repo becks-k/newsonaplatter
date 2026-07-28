@@ -2,7 +2,7 @@ import json
 import os
 from dotenv import load_dotenv
 from openai import OpenAI 
-import output 
+import model
 
 
 # Functions
@@ -27,8 +27,8 @@ def load_config() -> dict:
 def generate_summary(config: dict, news:list):
     client = OpenAI(api_key=config.get("api_key"))
 
-    system_prompt = load_prompt("prompts/system_prompt.txt")
-    user_prompt = load_prompt("prompts/summary_prompt.txt") + str(news)
+    system_prompt = load_prompt("prompts/summarise_system_prompt.txt")
+    user_prompt = load_prompt("prompts/summarise_user_prompt.txt") + str(news)
     
     response = client.responses.parse(
         model=config.get("model"),
@@ -36,10 +36,29 @@ def generate_summary(config: dict, news:list):
             {"role":"system", "content":system_prompt},
             {"role":"user", "content":user_prompt}
         ],
-        text_format=output.ExtractedFacts
+        text_format=model.ExtractedFacts
     )
 
     return response.output_parsed
+
+def generate_implications(config: dict, news:list, facts:dict):
+    client = OpenAI(api_key=config.get("api_key"))
+    
+    system_prompt = load_prompt("prompts/causal_system_prompt.txt")
+    user_prompt = load_prompt("prompts/causal_user_prompt.txt") + str(news) + str(facts)
+        
+    response = client.responses.parse(
+        model=config.get("model"),
+        input=[
+            {"role":"system", "content":system_prompt},
+            {"role":"user", "content":user_prompt}
+        ],
+        text_format=model.ArticleGraph
+    )
+
+    return response.output_parsed
+
+    
 
 # config = load_config()
 # facts = generate_summary(config, news)

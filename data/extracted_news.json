@@ -1,0 +1,90 @@
+{
+  "articles": [
+    {
+      "id": "a7ea5ca8-c5ca-4fb2-a199-287c36934dfa",
+      "title": "The cocaine superhighway from Ecuador to Europe - the BBC reports on gangs and the police fightback",
+      "summary": "The BBC reports on Ecuadorian police conducting raids as part of a response to a surge in drug-related crime. The article links trafficking routes from Ecuador\u2019s Dur\u00e1n to European cities, citing President Daniel Noboa\u2019s claim that around 70% of cocaine reaching Europe and the US is funnelled out of Ecuador. It says cocaine is sourced from Colombia and Peru and moved by home-grown gangs with alleged links to Mexican cartels and Albanian mafia groups, aided by weak border controls and underfunded security forces. The immediate outcome described is the seizure of weapons during an operation, described as a small victory amid a prolonged conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cdx7n1r54nno?at_medium=RSS&at_campaign=rss",
+      "primary_event": "Ecuadorian police conduct an armed raid and seize weapons as part of efforts to counter cocaine trafficking linked to gangs.",
+      "event_type": [
+        "Law",
+        "Geopolitics",
+        "Others"
+      ],
+      "countries": [
+        "Ecuador",
+        "Colombia",
+        "Peru",
+        "United Kingdom",
+        "United States"
+      ],
+      "key_actors": [
+        "Daniel Noboa",
+        "Ecuador's police",
+        "Mexican cartels",
+        "Albanian mafia groups"
+      ],
+      "industries": [
+        "Law Enforcement",
+        "Transportation",
+        "Energy"
+      ],
+      "topics": [
+        "Drug Trafficking",
+        "National Security",
+        "Law Enforcement",
+        "Transnational Crime"
+      ]
+    },
+    {
+      "id": "8b75de8b-765b-4e45-a04f-23bfe2a1613a",
+      "title": "AI is making your life more expensive. Here\u2019s how",
+      "summary": "CNN reports that large-scale interest and investment in AI adoption is contributing to higher inflation in the US and raising prices for households. It cites claims from economists that AI\u2019s inflationary impact is about 0.2 percentage points of overall inflation, with effects concentrated in categories such as electricity and consumer electronics components. The article attributes price pressure to AI data center electricity demand exceeding supply, constrained memory chip supply, and knock-on effects to devices such as laptops, iPhones, iPads, and gaming consoles. It also describes company price increases by Apple, Sony, and Microsoft, and notes potential pressure on construction inputs and wages as data center buildouts strain resources. Federal Reserve officials are described as being alert to these dynamics.",
+      "url": "https://www.cnn.com/2026/07/28/economy/ai-boosting-inflation-us",
+      "primary_event": "CNN reports that AI-driven data center and component demand is adding upward pressure to US prices and inflation.",
+      "event_type": [
+        "Economy",
+        "Technology",
+        "Artificial Intelligence",
+        "Finance"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "key_actors": [
+        "Mark Zandi",
+        "Moody\u2019s Analytics",
+        "Federal Reserve",
+        "Pooja Sriram",
+        "Barclays",
+        "PJm Interconnection",
+        "America\u2019s largest grid operator",
+        "Bureau of Labor Statistics",
+        "Gregory Daco",
+        "EY-Parthenon",
+        "Thierry Wizman",
+        "Macquarie Group",
+        "Apple",
+        "Sony",
+        "Microsoft",
+        "Copilot"
+      ],
+      "industries": [
+        "Technology",
+        "Energy",
+        "Manufacturing",
+        "Financial Services",
+        "Transportation"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "Inflation",
+        "Energy",
+        "Supply Chains",
+        "Consumer Electronics",
+        "Labor and Wages",
+        "Electricity Demand"
+      ]
+    }
+  ]
+}
