@@ -1,0 +1,29 @@
+TASK
+
+Identify the most important causal chains within the graph.
+
+A reasoning path is an ordered sequence of connected nodes that explains how the primary event propagates into downstream consequences.
+
+Each path should:
+
+- begin with an explicit event or condition
+
+- follow only valid directed edges
+
+- end at a meaningful outcome
+
+- avoid loops
+
+- avoid repeating nodes
+
+Merge overlapping paths when appropriate.
+
+Ignore isolated nodes unless they represent a significant outcome.
+
+Return only the most informative reasoning paths.
+
+Do not analyse the implications.
+
+Only extract the reasoning paths.
+
+Return valid JSON.

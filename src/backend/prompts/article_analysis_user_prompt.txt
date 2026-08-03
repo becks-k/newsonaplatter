@@ -1,0 +1,47 @@
+TASK
+Your task is to transform this internal evidence into concise, user-facing strategic insights describing the real-world implications of the event.
+Analyse each reasoning path independently.
+Identify the most significant global implications.
+
+Focus on impacts affecting:
+- global economy
+- governments
+- financial markets
+- industries
+- technology
+- public health
+- energy
+- environment
+- international relations
+- supply chains
+- education
+
+Prioritise implications that are:
+
+- high impact
+- broad in scope
+- likely to affect multiple stakeholders
+
+Do not repeat the reasoning path.
+
+OUTPUT
+Your output for implications must read as though written by a human analyst.
+Write the implications naturally, explaining the real-world consequences of the event without referring to the analytical process used to derive them.
+Explain why the downstream outcome matters.
+
+Do not mention:
+
+- reasoning paths
+- causal graphs
+- Event Graph
+- nodes
+- edges
+- reasoning chains
+- internal analysis
+- inference process
+
+Assume the reader has access only to the news article.
+They do not know that reasoning paths, Event Graphs, or causal analyses exist.
+The reader should not be aware of the analytical process used to derive the implication.
+
+Return only valid JSON.

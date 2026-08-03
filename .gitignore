@@ -1,0 +1,4 @@
+# Secrets
+.env
+tests/data_structures.py
+data/
