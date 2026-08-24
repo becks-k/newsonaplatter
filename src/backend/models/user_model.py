@@ -6,9 +6,12 @@ class UserProfile(BaseModel):
     name: str
     location: str
     profession: str
-    industry: str
+    industry: list[str]
     interests: list[str]
     goals: list[str]
+
+class UserProfiles(BaseModel):
+    profiles: list[UserProfile]
     
 class UserNewsPreference:
     news_preference: dict[str, list[str]]

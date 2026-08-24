@@ -4,10 +4,12 @@ import json
 import utils.helper as helper
 from fastapi import FastAPI
 from api.articles import router as article_router
+from api.user import router as user_router
 
 
 app = FastAPI()
 app.include_router(article_router)
+app.include_router(user_router)
 
 # if __name__ == "__main__":
     
