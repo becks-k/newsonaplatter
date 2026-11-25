@@ -1,0 +1,11 @@
+[
+  {
+    "id": "user-001",
+    "name": "Alex Tan",
+    "location": "Singapore",
+    "profession": "Software Engineer",
+    "industry": ["Technology", "Finance"],
+    "interests": ["Artificial Intelligence", "Climate"],
+    "goals": ["Career development", "Financial planning"]
+  }
+]
